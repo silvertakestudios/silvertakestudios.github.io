@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Housefull: Privacy, Rules and Support</title>
+<meta name="description" content="Privacy policy, community rules, account deletion and support for the Housefull app by SilverTake Studios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain, calm, trustworthy; a legal page people can actually read.
+   IDEA: a cinema ticket. The summary is the ticket; the sections are the small print on its back.
+   PICTURE: the orange Housefull ticket with three columns (public / private / never) and a tear-off stub.
+   COLOUR and TYPE: the app's night blue #0E1116 and its orange #FF8A3D; Archivo condensed for titles, Inter for text.
+   LAYOUT: dark brand band with the mark and section links, the ticket, then one readable column of sections. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#15181d,#e9ecf1);--mute:light-dark(#5b6370,#9aa3b2);--rule:light-dark(#e5e7eb,#232a35);--soft:light-dark(#f6f7f9,#151a22);--link:light-dark(#b24c0c,#ff9f5f);--org:#ff8a3d;--org-ink:#1a0f06;--night:#0e1116}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",sans-serif;font-stretch:80%;font-weight:750;line-height:1.05;text-wrap:balance;margin:0}
+a{color:var(--link);text-underline-offset:3px}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere}html{scroll-padding-top:24px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.em{font-weight:600;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--night);color:#f2f4f7;padding-bottom:0}
+.brand{display:flex;align-items:center;gap:14px;max-width:1040px;margin:0 auto}
+.brand svg{width:52px;height:52px;flex:none}
+.brand b{font:800 26px/1 Archivo,sans-serif;font-stretch:80%;letter-spacing:.2px}
+.brand span{display:block;color:#9aa3b2;font-size:14px;margin-top:4px}
+.top h1{font-size:clamp(34px,5.4vw,52px);max-width:1040px;margin:clamp(26px,4vw,44px) auto 10px;color:#fff}
+.top p{max-width:1040px;margin:0 auto;color:#c4cad4;font-size:17px}
+.nav{max-width:1040px;margin:26px auto 0;display:flex;gap:6px;padding-bottom:14px}
+.nav a{color:#f2f4f7;text-decoration:none;font-weight:600;font-size:15px;padding:10px 14px;border-radius:999px;border:1px solid #2b3340;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+.nav a:hover,.nav a:focus-visible{border-color:var(--org);color:var(--org);outline:none}
+</style>
+<header class="band top">
+  <div class="brand">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb35e"/><stop offset="1" stop-color="#ff7a2f"/></linearGradient></defs>
+      <rect x="4" y="4" width="92" height="92" rx="22" fill="url(#g)"/>
+      <g fill="#1a0f06"><rect x="13" y="12" width="9" height="7" rx="2"/><rect x="29" y="12" width="9" height="7" rx="2"/><rect x="45.5" y="12" width="9" height="7" rx="2"/><rect x="62" y="12" width="9" height="7" rx="2"/><rect x="78" y="12" width="9" height="7" rx="2"/>
+      <rect x="13" y="81" width="9" height="7" rx="2"/><rect x="29" y="81" width="9" height="7" rx="2"/><rect x="45.5" y="81" width="9" height="7" rx="2"/><rect x="62" y="81" width="9" height="7" rx="2"/><rect x="78" y="81" width="9" height="7" rx="2"/>
+      <polygon points="50,28 56.5,44 73,45 60,55.5 64.5,72 50,62.5 35.5,72 40,55.5 27,45 43.5,44"/></g>
+    </svg>
+    <div><b>Housefull</b><span>Rate it. Share it. · by <a href="../" style="color:inherit">SilverTake Studios</a></span></div>
+  </div>
+  <h1>Privacy, community rules and support</h1>
+  <p>Last updated 10 December 2026. This page covers the Housefull app for iPhone and Android.</p>
+  <nav class="nav scroll" aria-label="Sections">
+    <a href="#privacy">Privacy policy</a><a href="#rules">Community rules</a><a href="#delete-account">Delete your account</a><a href="#support">Support</a>
+  </nav>
+</header>
+
+<style>
+.ticketwrap{background:linear-gradient(var(--night) 0 38%,var(--bg) 38%);padding-top:22px}
+.ticket{max-width:1040px;margin:0 auto;background:var(--org);color:var(--org-ink);border-radius:18px;display:grid;grid-template-columns:minmax(0,1fr) 150px;
+  -webkit-mask:radial-gradient(circle 16px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 16px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat;
+  mask:radial-gradient(circle 16px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 16px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat;box-shadow:0 18px 40px -24px #0008}
+.tk-main{padding:clamp(22px,3vw,34px) clamp(22px,3.4vw,40px)}
+.tk-main h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:18px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.cols h3{font-size:19px;font-stretch:90%;margin-bottom:8px;padding-bottom:8px;border-bottom:2px solid #1a0f0633}
+.cols ul{margin:0;padding:0;list-style:none;font-size:15.5px;line-height:1.5}
+.cols li{padding:3px 0}
+.stub{border-left:3px dashed #1a0f0655;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:18px 12px;gap:6px}
+.stub b{font:800 42px/1 Archivo,sans-serif;font-stretch:75%}
+.stub span{font-size:13px;font-weight:600;line-height:1.3}
+@media(max-width:760px){.ticket{grid-template-columns:minmax(0,1fr);-webkit-mask:none;mask:none}.cols{grid-template-columns:minmax(0,1fr);gap:16px}.stub{border-left:0;border-top:3px dashed #1a0f0655;flex-direction:row;gap:12px}.stub b{font-size:30px}}
+</style>
+<section class="ticketwrap" style="padding-inline:max(5vw,16px)" aria-label="Summary">
+  <div class="ticket">
+    <div class="tk-main">
+      <h2>Housefull keeps only what it needs to show your ratings</h2>
+      <div class="cols">
+        <div><h3>Public in the app</h3><ul><li>Your username and display name</li><li>Your ratings and reviews</li><li>Whether you marked spoilers</li></ul></div>
+        <div><h3>Private to you</h3><ul><li>Your email address</li><li>Your watchlist</li><li>People you blocked</li><li>Reviews you reported</li></ul></div>
+        <div><h3>Never collected</h3><ul><li>Location or contacts</li><li>Photos from your library</li><li>Advertising or tracking IDs</li></ul></div>
+      </div>
+    </div>
+    <div class="stub"><b>₹0</b><span>Free app<br>no ads, no tracking</span></div>
+  </div>
+</section>
+
+<style>
+main{max-width:800px;margin:0 auto;padding:clamp(34px,5vw,64px) max(5vw,16px) 24px}
+main>section{padding-top:clamp(28px,4vw,44px);margin-top:clamp(28px,4vw,44px);border-top:1px solid var(--rule)}
+main>section:first-child{border-top:0;margin-top:0;padding-top:0}
+main h2{font-size:clamp(32px,4.4vw,44px);margin-bottom:14px}
+main h3{font-size:22px;font-stretch:88%;margin:30px 0 8px}
+main p,main li{max-width:68ch}
+main ul,main ol{padding-left:1.25em}
+main li{margin:5px 0}
+.lead{font-size:18px;color:var(--ink)}
+.note{color:var(--mute);font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule)}
+th{font-size:13px;font-weight:600;color:var(--mute)}
+td:first-child{font-weight:600}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-weight:500;font-size:13px}.stack td:empty{display:none}}
+.rules{counter-reset:r;list-style:none;padding:0}
+.rules li{counter-increment:r;position:relative;padding:12px 0 12px 52px;margin:0;border-bottom:1px solid var(--rule)}
+.rules li::before{content:counter(r);position:absolute;left:0;top:12px;width:34px;height:34px;border-radius:50%;background:var(--org);color:var(--org-ink);font:800 18px/34px Archivo,sans-serif;text-align:center}
+.rules b{display:block}
+.box{background:var(--soft);border-radius:14px;padding:18px 20px;margin:18px 0}
+.box p{margin:0 0 8px}.box p:last-child{margin:0}
+.steps{padding-left:1.4em}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:14px 0}
+.mail .em{font-size:19px}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--org);color:var(--org-ink);cursor:pointer}
+button:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+</style>
+<main>
+
+<section id="privacy">
+  <h2>Privacy policy</h2>
+  <p class="lead">Housefull lets you find films and web series, rate and review them, and share a rating card to Instagram or WhatsApp. This policy explains what information the app handles, why, and the choices you have.</p>
+
+  <h3>Who we are</h3>
+  <p>Housefull is made by SilverTake Studios, the studio name of an independent app developer based in India (“we”, “us”). You can reach us at <span class="em">silvertakestudios@gmail.com</span>. This address is also our contact for privacy questions and complaints.</p>
+
+  <h3>Using Housefull without an account</h3>
+  <p>You can browse, search and read reviews without an account. We don't store anything about you on our servers while you do this. To rate, review or keep a watchlist, you need an account.</p>
+
+  <h3>What we collect when you have an account</h3>
+  <table class="stack">
+    <thead><tr><th>Information</th><th>Why we need it</th><th>Who can see it</th></tr></thead>
+    <tbody>
+      <tr><td>Email address, and a password if you sign up with email</td><td>To sign you in and send sign-in and password-reset emails</td><td>Only us. Passwords are stored only in scrambled (hashed) form, so we can't read them.</td></tr>
+      <tr><td>Name from Apple or Google</td><td>If you continue with Apple or Google, to suggest your display name. You can change it before saving.</td><td>Everyone using Housefull, as your display name</td></tr>
+      <tr><td>Username and display name</td><td>To show who wrote a review</td><td>Everyone using Housefull</td></tr>
+      <tr><td>Ratings and reviews</td><td>To show your opinion and work out each title's community score. This includes the star rating, review text, the like (heart), the date you watched and the spoiler setting.</td><td>Everyone using Housefull</td></tr>
+      <tr><td>Watchlist</td><td>To keep your list on every phone you sign in to</td><td>Only you</td></tr>
+      <tr><td>People you block</td><td>To hide their reviews from you</td><td>Only you</td></tr>
+      <tr><td>Reports you send</td><td>To check a review against the community rules</td><td>Only us</td></tr>
+      <tr><td>Your news email choice</td><td>To email you about new apps and games from SilverTake Studios, only if you tick the box. It is off unless you turn it on.</td><td>Only us</td></tr>
+    </tbody>
+  </table>
+  <p class="note">If you continue with Apple and choose “Hide My Email”, Apple gives us a private relay address instead of your real one. We never receive your Apple or Google password.</p>
+  <p class="note">Rating cards are made on your phone. They leave it only when you choose to share or save one.</p>
+
+  <h3>What we don't collect</h3>
+  <ul>
+    <li>Your location, contacts, camera or microphone.</li>
+    <li>Photos from your library. Housefull only adds a rating card to Photos when you tap Save.</li>
+    <li>Advertising IDs or anything that tracks you across other apps and websites.</li>
+    <li>Usage analytics. The app has no advertising or analytics tools.</li>
+  </ul>
+  <p>We don't sell your information or use it for advertising.</p>
+
+  <h3>Services Housefull uses</h3>
+  <table class="stack">
+    <thead><tr><th>Service</th><th>What it does</th><th>What it receives</th></tr></thead>
+    <tbody>
+      <tr><td>Supabase</td><td>Our database and sign-in service</td><td>Your account details and everything you post. Its servers may be outside India.</td></tr>
+      <tr><td>Sign in with Apple</td><td>Signs you in, if you choose it</td><td>Apple tells us your email address (or a private relay address) and, the first time only, your name</td></tr>
+      <tr><td>Google Sign-In</td><td>Signs you in, if you choose it</td><td>Google tells us your email address and name</td></tr>
+      <tr><td>Our email provider</td><td>Sends sign-in and password-reset emails, and news emails if you opted in</td><td>Your email address</td></tr>
+      <tr><td>TMDB (The Movie Database)</td><td>Film and series details, posters, cast and where-to-watch information</td><td>The ordinary details of a web request from your phone, such as its IP address and the title being loaded. No account details.</td></tr>
+      <tr><td>YouTube</td><td>Trailer pictures. Trailers open in YouTube.</td><td>The ordinary details of a web request. YouTube's own privacy policy applies when you watch.</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Where-to-watch links open the streaming service or its listing page. Those sites have their own privacy policies.</p>
+
+  <h3>How long we keep it</h3>
+  <p>We keep your information for as long as your account exists. When you delete your account, your information is removed from our database straight away (see <a href="#delete-account">Delete your account</a>). Copies may stay in our database provider's routine backups for a short time before those backups are replaced.</p>
+
+  <h3>Your choices and rights</h3>
+  <ul>
+    <li>Edit or delete any review at any time from the review screen.</li>
+    <li>Turn news emails on or off at any time in My Films, or use the unsubscribe link in any news email.</li>
+    <li>Delete your whole account from inside the app.</li>
+    <li>Ask us what information we hold about you, or ask us to correct it, by email.</li>
+    <li>Withdraw your consent by deleting your account.</li>
+    <li>Complain to us first. We aim to reply within 7 days. If you're not satisfied, you can complain to the Data Protection Board of India.</li>
+  </ul>
+
+  <h3>Children</h3>
+  <p>Housefull is not made for children. If you're under 18, use it only with permission from a parent or guardian. If you believe a child has given us information without that permission, email us and we'll delete it.</p>
+
+  <h3>Security</h3>
+  <p>The app talks to our servers only over encrypted connections. Database rules let each person change only their own reviews, watchlist and settings.</p>
+
+  <h3>Changes to this policy</h3>
+  <p>If we change how Housefull handles information, we'll update this page and the date at the top.</p>
+</section>
+
+<section id="rules">
+  <h2>Community rules and terms of use</h2>
+  <p class="lead">Housefull is for honest opinions about films and series. Say what you really thought about the film, and keep it respectful about people.</p>
+  <ol class="rules">
+    <li><b>Review the film or series, not people.</b>Criticise the story, the acting or the music as much as you like. Don't attack other users, fans, or anyone's family.</li>
+    <li><b>No hate or harassment.</b>No slurs, threats or bullying, and no attacks on anyone's religion, caste, gender, sexuality, language, region, looks or disability.</li>
+    <li><b>Mark your spoilers.</b>Turn on “Contains spoilers” if your review gives away twists or the ending.</li>
+    <li><b>Be genuine.</b>Rate what you actually watched. No fake or paid reviews, no review bombing, and no extra accounts.</li>
+    <li><b>Keep it clean and legal.</b>No sexual content, graphic violence, or anything that breaks the law.</li>
+    <li><b>No piracy or spam.</b>No links to or tips for pirated copies. No adverts or repeated posts.</li>
+    <li><b>Keep private details private.</b>Don't post anyone's phone number, address or other personal details.</li>
+  </ol>
+
+  <h3>What happens when someone breaks the rules</h3>
+  <ul>
+    <li>The app stops some offensive words before a review is posted.</li>
+    <li>Anyone can report a review: tap the ··· button on it and pick a reason.</li>
+    <li>Anyone can block a user from the same button. Their reviews disappear for you, and you can unblock them later from My Films → Blocked users.</li>
+    <li>We check every report within 24 hours. We remove reviews that break these rules, and we suspend or delete the accounts that posted them.</li>
+  </ul>
+
+  <h3>Terms of use</h3>
+  <ul>
+    <li>By creating an account you agree to these rules. There is no tolerance for objectionable content or abusive users.</li>
+    <li>Your reviews belong to you. By posting one, you let Housefull show it to other people in the app.</li>
+    <li>We may remove any review, or suspend or delete any account, that breaks these rules.</li>
+    <li>Film and series information comes from TMDB and may contain mistakes. Housefull is not connected to or endorsed by TMDB, JustWatch, YouTube, any film studio or any streaming service.</li>
+    <li>Housefull is free and provided as it is. We may change or stop it at any time.</li>
+    <li>These terms are governed by the laws of India.</li>
+  </ul>
+</section>
+
+<section id="delete-account">
+  <h2>Delete your account</h2>
+  <p class="lead">You can delete your Housefull account and everything in it from inside the app. It takes effect straight away.</p>
+  <h3>In the app</h3>
+  <ol class="steps">
+    <li>Open Housefull and go to the <b>My Films</b> tab.</li>
+    <li>Scroll to the bottom and tap <b>Delete account</b>.</li>
+    <li>Confirm. If you joined with Apple, Apple asks you to confirm too. You're signed out, and your account is gone.</li>
+  </ol>
+  <h3>If you can't open the app</h3>
+  <p>Email <span class="em">silvertakestudios@gmail.com</span> from the address you signed up with, with the subject “Delete my Housefull account”. We'll delete it within 7 days and reply to confirm.</p>
+  <div class="box">
+    <p><b>What gets deleted:</b> your email address and sign-in, username, display name, every rating and review, your watchlist, your blocks, the reports you sent and your news email choice. If you joined with Apple, we also ask Apple to stop sharing your details with Housefull.</p>
+    <p><b>What we can't delete:</b> rating cards you saved to your phone or posted on Instagram, WhatsApp or anywhere else. Those stay wherever you put them.</p>
+    <p>Signing out does not delete anything.</p>
+  </div>
+</section>
+
+<section id="support">
+  <h2>Support</h2>
+  <p class="lead">Questions, a bug, a review that breaks the rules, or a request about your data: write to us.</p>
+  <div class="mail"><span class="em" id="addr">silvertakestudios@gmail.com</span><button type="button" id="copy">Copy address</button><span class="note" id="copied" role="status"></span></div>
+  <p>It helps to include your Housefull username and, if it's about a title, its name. We usually reply within 2 working days.</p>
+  <p class="note">The quickest way to report a single review is the ··· button on it in the app.</p>
+</section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--rule);color:var(--mute);font-size:14px}
+footer div{max-width:800px;margin:0 auto}footer p{margin:0 0 6px}
+</style>
+<footer class="band">
+  <div>
+    <p>Film and series data and images from TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB. Where-to-watch information by JustWatch.</p>
+    <p>© 2026 SilverTake Studios</p>
+  </div>
+</footer>
+
+<script>
+{
+  const go = () => {
+    const id = location.hash.slice(1);
+    const el = id && document.getElementById(id);
+    if (el) el.scrollIntoView({ block: 'start' });
+  };
+  window.addEventListener('hashchange', go);
+  window.addEventListener('load', go);
+
+  const btn = document.getElementById('copy');
+  const msg = document.getElementById('copied');
+  btn.addEventListener('click', () => {
+    const text = document.getElementById('addr').textContent.trim();
+    const done = (ok) => { msg.textContent = ok ? 'Copied' : 'Select the address to copy it'; };
+    try {
+      navigator.clipboard.writeText(text).then(() => done(true), () => done(false));
+    } catch (e) { done(false); }
+  });
+}
+</script>
+</body>
+</html>
