@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SilverTake Studios</title>
+<meta name="description" content="SilverTake Studios makes apps and games. Home of Housefull, the app for rating films and web series and sharing your rating card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: small, confident studio front door. IDEA: a cinema lobby board listing what's showing.
+   PICTURE: the Housefull app tile, large, on the night-blue band. COLOUR/TYPE: night #0E1116, orange #FF8A3D; Archivo condensed + Inter.
+   LAYOUT: one band with the studio name, one card per app, a footer with the contact address. */
+:root{--night:#0e1116;--ink:#f2f4f7;--mute:#9aa3b2;--card:#161b23;--rule:#262d38;--org:#ff8a3d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--night);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;display:flex;flex-direction:column}
+h1,h2{font-family:Archivo,"Arial Narrow",sans-serif;font-stretch:80%;font-weight:780;line-height:1.05;margin:0;text-wrap:balance}
+a{color:var(--org);text-underline-offset:3px}
+main{flex:1;width:100%;max-width:960px;margin:0 auto;padding:clamp(40px,7vw,96px) max(5vw,18px) 40px}
+.eyebrow{color:var(--mute);font-size:15px;margin:0 0 10px}
+h1{font-size:clamp(42px,7vw,68px)}
+.lead{color:#c4cad4;font-size:18px;max-width:52ch;margin:16px 0 0}
+.app{margin-top:clamp(36px,6vw,64px);background:var(--card);border:1px solid var(--rule);border-radius:22px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:120px minmax(0,1fr);gap:clamp(18px,3vw,32px);align-items:center}
+.app svg{width:120px;height:120px;filter:drop-shadow(0 14px 24px #0008)}
+.app h2{font-size:clamp(30px,4vw,40px)}
+.app p{margin:8px 0 0;color:#c4cad4;max-width:56ch}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--rule);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.links a:first-child{background:var(--org);border-color:var(--org);color:#1a0f06}
+.links a:hover,.links a:focus-visible{border-color:var(--org);outline:none}
+footer{border-top:1px solid var(--rule);color:var(--mute);font-size:14px;padding:22px max(5vw,18px)}
+footer div{max-width:960px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:560px){.app{grid-template-columns:minmax(0,1fr)}.app svg{width:88px;height:88px}}
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Independent studio · India</p>
+  <h1>SilverTake Studios</h1>
+  <p class="lead">We make apps and games for people who love films, stories and a good time on their phone.</p>
+
+  <section class="app" aria-labelledby="hf">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb35e"/><stop offset="1" stop-color="#ff7a2f"/></linearGradient></defs>
+      <rect x="4" y="4" width="92" height="92" rx="22" fill="url(#g)"/>
+      <g fill="#1a0f06"><rect x="13" y="12" width="9" height="7" rx="2"/><rect x="29" y="12" width="9" height="7" rx="2"/><rect x="45.5" y="12" width="9" height="7" rx="2"/><rect x="62" y="12" width="9" height="7" rx="2"/><rect x="78" y="12" width="9" height="7" rx="2"/>
+      <rect x="13" y="81" width="9" height="7" rx="2"/><rect x="29" y="81" width="9" height="7" rx="2"/><rect x="45.5" y="81" width="9" height="7" rx="2"/><rect x="62" y="81" width="9" height="7" rx="2"/><rect x="78" y="81" width="9" height="7" rx="2"/>
+      <polygon points="50,28 56.5,44 73,45 60,55.5 64.5,72 50,62.5 35.5,72 40,55.5 27,45 43.5,44"/></g>
+    </svg>
+    <div>
+      <h2 id="hf">Housefull</h2>
+      <p>Find films and web series, see where they're streaming in India, rate and review them, and share your rating card to Instagram and WhatsApp. For iPhone and Android.</p>
+      <div class="links">
+        <a href="housefull/">Privacy and rules</a>
+        <a href="housefull/#delete-account">Delete your account</a>
+        <a href="housefull/#support">Support</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div>
+    <span>Contact: <a href="mailto:silvertakestudios@gmail.com">silvertakestudios@gmail.com</a></span>
+    <span>© 2026 SilverTake Studios</span>
+  </div>
+</footer>
+</body>
+</html>
